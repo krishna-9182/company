@@ -1,0 +1,113 @@
+/* ================= HEADER ================= */
+.header {@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* vertical centering */
+  padding: 10px 20px;
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  position: sticky; 
+  top: 0;
+  z-index: 100;
+  font-family: "Poppins", sans-serif; 
+  height: 40px; 
+  gap: 10px;
+}
+
+/* --- Logo Section --- */
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 1; 
+  min-width: 0;   
+}
+
+.logo-img {
+  height: 60px; /* increased from 50px */
+  width: auto;
+  flex-shrink: 1;
+}
+
+.logo-text {
+  font-size: 22px; /* increased from 14px */
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: white;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  padding: 4px 10px; /* slightly bigger padding */
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(37, 117, 252, 0.25);
+  white-space: nowrap;
+  flex-shrink: 1;
+  min-width: 0;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+/* --- Navigation Links --- */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 18px; /* increase spacing */
+  flex-shrink: 1; 
+  min-width: 0; 
+
+}
+
+.nav a {
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif; /* change font here */
+  font-size: 17px; /* reasonable size for desktop */
+  color: #444;
+  font-weight: 500;
+  transition: 0.3s ease;
+  white-space: nowrap;
+  flex-shrink: 1; 
+  cursor: pointer;
+}
+
+.nav a:hover {
+  color: #2575fc;
+}
+
+/* --- Contact Button --- */
+.contact-btn {
+  padding: 5px 12px; /* slightly bigger */
+  border-radius: 6px;
+  background: #2575fc;
+  color: white !important;
+  font-weight: 600;
+  font-size: 13px; /* slightly bigger */
+  transition: 0.3s ease;
+  white-space: nowrap;
+  flex-shrink: 1;
+  min-width: 0;
+}
+
+.contact-btn:hover {
+  background: #1d5ad1;
+}
+
+
+/* ================= RESPONSIVE SCALING ================= */
+@media (max-width: 1024px) {
+  .logo-img { height: 45px; }
+  .logo-text { font-size: 13px; padding: 2px 6px; }
+  .nav a { font-size: 11px; }
+  .contact-btn { font-size: 11px; padding: 3px 8px; }
+}
+
+@media (max-width: 768px) {
+  .logo-img { height: 40px; }
+  .logo-text { font-size: 12px; padding: 2px 5px; }
+  .nav a { font-size: 10px; }
+  .contact-btn { font-size: 10px; padding: 2px 6px; }
+}
+
+@media (max-width: 480px) { 
+  .logo-img { height: 35px; }
+  .logo-text { font-size: 7px; padding: 2px 4px; }
+  .nav a { font-size: 9px; }
+  .contact-btn { padding: 1px 5px; }
+}

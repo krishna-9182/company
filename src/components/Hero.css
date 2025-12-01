@@ -1,0 +1,116 @@
+.hero {
+  padding: 140px 20px;
+  min-height: 40vh;
+  background-image: url("../images/backgroung-home.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* dark overlay */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.75),
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.3)
+  );
+  z-index: 0;
+}
+
+.hero * {
+  position: relative;
+  z-index: 1;
+  font-family: "Poppins", sans-serif !important;
+}
+
+/* main heading */
+.hero h1 {
+  font-size: 56px;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.25;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* subheading */
+.hero p {
+  font-size: 18px;
+  color: #e0e0e0;
+  max-width: 650px;
+  margin: 10px auto 0;
+  text-align: center;
+}
+
+/* buttons */
+.hero-btn {
+  margin-top: 28px;
+  background: #ff7a32;
+  color: #fff;
+  padding: 14px 34px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.25s ease; 
+  width: 180px; 
+  margin-left: 650px;
+}
+
+.hero-btn:hover {
+  background: #ff5c00;
+  transform: translateY(-3px);
+}
+
+/* =================== MOBILE RESPONSIVE =================== */
+
+/* Tablets and small desktops */
+
+
+/* Small tablets / large phones */
+@media (max-width: 768px) {
+  .hero {
+    padding: 100px 15px;
+  }
+  .hero h1 {
+    font-size: 40px;
+  }
+  .hero p {
+    font-size: 15px;
+    max-width: 450px;
+  }
+  .hero-btn {
+    padding: 10px 24px;
+    font-size: 15px;
+    width: 150px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+  .hero {
+    padding: 80px 10px;
+    min-height: 30vh;
+  }
+  .hero h1 {
+    font-size: 23px;
+  }
+  .hero p {
+    font-size: 14px;
+    max-width: 300px;
+  }
+  .hero-btn {
+    padding: 8px 20px;
+    font-size: 14px;
+  
+    margin-left: 108px;
+  }
+}

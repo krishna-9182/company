@@ -1,0 +1,115 @@
+/* ================== IMPORT FONT ================== */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+/* ================== FOOTER BASE ================== */
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 50px 20px 20px;
+  font-family: 'Roboto', sans-serif; /* Amazing modern font */
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.footer-section {
+  flex: 1 1 200px; /* responsive sizing */
+  min-width: 180px;
+}
+
+.footer-section h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #ff7a32;
+  font-weight: 700;
+  font-family: 'Roboto', sans-serif;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.footer-section p {
+  margin: 5px 0;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.social-links a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  color: #ff7a32;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* ================== TABLET RESPONSIVE ================== */
+@media (max-width: 1024px) {
+  .footer-container {
+    gap: 30px;
+  }
+  .footer-section h3 {
+    font-size: 16px;
+  }
+  .footer-section ul li,
+  .footer-section p,
+  .social-links a {
+    font-size: 13px;
+  }
+}
+
+/* ================== MOBILE 2-COLUMNS ================== */
+@media (max-width: 480px) {
+  .footer-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columns */
+    gap: 20px;
+  }
+
+  .footer-section {
+    min-width: 0;
+  }
+
+  .footer-section h3 {
+    font-size: 13px;
+  }
+
+  .footer-section ul li,
+  .footer-section p,
+  .social-links a {
+    font-size: 11px;
+  }
+
+  .footer-bottom {
+    text-align: center;
+    font-size: 10px;
+    margin-top: 15px;
+  }
+}

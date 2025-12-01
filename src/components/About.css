@@ -1,0 +1,12 @@
+.footer-section.about-us ul {
+  list-style: disc; /* or circle if you prefer */
+  padding-left: 20px; /* spacing for bullets */
+  margin: 0;
+}
+
+.footer-section.about-us ul li {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #c34040;
+  margin-bottom: 6px;
+}

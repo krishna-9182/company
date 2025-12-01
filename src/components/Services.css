@@ -1,0 +1,147 @@
+/* SERVICES SECTION */
+.services {
+  padding: 70px 60px;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  background-color: #e0f7fa;
+  color: #333;
+}
+
+/* Section Title */
+.services h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  margin-top: 0;
+}
+
+/* SLIDER CONTAINER */
+.slider-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* SLIDER WRAPPER */
+.slider-wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: nowrap;     
+  width: 100%;
+  overflow-x: auto;      
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbar */
+.slider-wrapper::-webkit-scrollbar {
+  display: none;
+}
+
+/* ARROW BUTTONS */
+.arrow-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 12px 16px;
+  font-size: 26px;
+  border: none;
+  border-radius: 50%;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+  z-index: 10;
+}
+
+.arrow-btn:hover {
+  background: #005fcc;
+}
+
+.arrow-btn:disabled {
+  background: #cfcfcf;
+  cursor: not-allowed;
+}
+
+.left-arrow {
+  left:5px;
+}
+
+.right-arrow {
+  right: 5px;
+}
+
+/* CARD STYLING */
+.card {
+  width: 320px !important;
+  min-width: 320px !important;
+  max-width: 200px !important;
+  flex-shrink: 0 !important;
+
+  height: 220px;
+  border-radius: 20px;
+  overflow: hidden;
+
+  background: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  transition: 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* CARD IMAGE FIX */
+.card img {
+  width: 100% !important;
+  height: 100px;
+  object-fit: cover;
+}
+
+/* CARD TITLE */
+.card h3 {
+  margin: 15px 0;
+  font-size: 22px;
+  color: #333;
+  text-align: center;
+}
+
+/* RESPONSIVE (MOBILE) */
+@media (max-width: 768px) {
+  .slider-wrapper {
+    flex-direction: column;
+    gap: 20px;
+    overflow: visible;
+  }
+
+  .card {
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+    height: auto;
+  }
+
+  .card img {
+    height: 180px;
+  }
+
+  .arrow-btn {
+    font-size: 20px;
+    padding: 10px 14px;
+  }
+
+  .left-arrow {
+    left: 5px;
+  }
+
+  .right-arrow {
+    right: 5px;
+  }
+}
